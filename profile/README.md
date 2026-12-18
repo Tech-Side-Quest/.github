@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="TECH SIDE QUEST. Small models. Massive possibilities. Experiments 001 Mirage Playground, 002 Mirage Traffic Monitor, 003 Project Echo." width="100%">
+<img src="banner.svg" alt="TECH SIDE QUEST. Small models. Massive possibilities. Experiments 001 Mirage Playground, 002 Mirage Traffic Monitor, 003 Project Echo, 004 Project Perspective." width="100%">
 
 **Small models. Massive possibilities.**
 
@@ -19,6 +19,7 @@ Tech Side Quest builds small, hands-on experiments with on-device AI: models mea
 | **001** | **[MIRAGE PLAYGROUND](https://github.com/Tech-Side-Quest/mirage-playground)** | A real-time vision AI dashboard for Cactus Compute's 22 MB Mirage model. It shows live detection, segmentation, OCR and relations from your webcam, with measured latency. | Mirage · CPU | MIT (open source) |
 | **002** | **[MIRAGE TRAFFIC MONITOR](https://github.com/Tech-Side-Quest/mirage-traffic-monitor)** | Counts vehicles in your own traffic video: detection, class colours, tracking and line counting, with CSV/JSON export. Accuracy is unvalidated until you compare it with your own count. | Mirage · CPU | MIT (open source) |
 | **003** | **[PROJECT ECHO](https://github.com/Tech-Side-Quest/project-echo)** | A local desk agent that watches, remembers and alerts. It remembers your objects, says where it last saw them, and answers by voice in English or Hinglish. Discord alerts are optional. A publicly available experimental project. | Mirage · Whistle · Needle | None yet: public source, all rights reserved |
+| **004** | **[PROJECT PERSPECTIVE](https://github.com/Tech-Side-Quest/project-perspective)** | Can you change the camera after taking a single photo? Four versions answer it side by side: a depth mesh with LaMa, refined geometry, mask-constrained Stable Diffusion inpainting, and Apple SHARP 3D Gaussians. Each is measured on real held-out views, including where it does not win. | Depth Anything V2 · LaMa · SD · SHARP | MIT code; weights keep their own licences (SHARP: research use only) |
 
 ## ▌ How we build
 
@@ -38,7 +39,7 @@ cd <experiment>
 ./setup.sh && ./start.sh
 ```
 
-Each README lists the exact requirements, known limitations and test commands.
+PROJECT PERSPECTIVE keeps these in `scripts/`: `./scripts/setup.sh && ./scripts/start.sh`. Each README lists the exact requirements, known limitations and test commands.
 
 ---
 
